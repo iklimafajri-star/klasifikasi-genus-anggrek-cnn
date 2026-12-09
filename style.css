@@ -1,0 +1,57 @@
+.hero {
+    padding: 1.5rem 1.75rem;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #2d1b4e 0%, #5b2c6f 55%, #8e44ad 100%);
+    color: #ffffff;
+    margin-bottom: 1.25rem;
+}
+
+.hero .badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.18);
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero h1 {
+    margin: 0 0 0.4rem 0;
+    font-size: 1.85rem;
+}
+
+.hero p {
+    margin: 0;
+    opacity: 0.92;
+    font-size: 0.98rem;
+}
+
+.mini-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.9rem;
+    background-color: #fafafa;
+    margin-bottom: 0.5rem;
+}
+
+.mini-card h4 {
+    margin: 0 0 0.25rem 0;
+    font-size: 0.9rem;
+    color: #4a5568;
+}
+
+.mini-card p {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1a202c;
+}
+
+.footer {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #64748b;
+}
